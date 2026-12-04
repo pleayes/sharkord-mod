@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build outputs (keep build script sources under apps/*/build/)
+dist/
+dist-ssr/
+build/
+!apps/server/build/
+!apps/desktop/build/
+apps/server/build/out/
+apps/server/build/temp/
+apps/desktop/dist/
+apps/desktop/out/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local server runtime data & SQLite databases
+apps/server/data/
+apps/server/data-test/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Logs & OS / editor temporary files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Repo-specific local exclusions
+/.github/copilot-instructions.md
+/cenas.txt
+/cenas.md
+/DockerCenas
+/experiments
+.direnv/
